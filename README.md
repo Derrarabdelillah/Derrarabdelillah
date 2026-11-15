@@ -17,7 +17,7 @@ and turning ideas into products.
 [![GitHub stars](https://img.shields.io/github/stars/Derrarabdelillah?style=for-the-badge&logo=github&label=Stars&color=181717)](https://github.com/Derrarabdelillah?tab=repositories)
 [![Profile Views](https://komarev.com/ghpvc/?username=Derrarabdelillah&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS)](https://github.com/Derrarabdelillah)
 
-[LinkedIn](https://linkedin.com/in/abdelillahderrar) • [Instagram](https://instagram.com/abdelillah.dev) • [Portfolio](https://linktr.ee/AbdelillahPortfolio)
+[LinkedIn](https://linkedin.com/in/abdelillahderrar) • [Instagram](https://instagram.com/abdelillah.dev) • [Portfolio](https://www.abdelillahdev.work.gd)
 
 </div>
 
@@ -32,12 +32,11 @@ focus:
   - Web Application Development
   - Frontend Engineering
   - Backend Engineering
-  - Database Design
   - AI-Powered Applications
 currently_learning:
-  - System Design
-  - AI Tools, Claude, Claude code
-  - Cloud Technologies
+  - LLM's, AI-Driven Development, AI-Integrations, Agentic AI Web Apps
+  - System Design, Design Patterns
+  - Reading Books: The Pragmatic Programmer, Data intensive applications
 
 mindset: Build, Learn, Improve, Repeat
 ```
