@@ -37,7 +37,7 @@ currently_learning:
   - LLM's, AI-Driven Development, AI-Integrations, Agentic AI Web Apps
   - System Design, Design Patterns
   - Reading Books: The Pragmatic Programmer, Data intensive applications
-
+  - Building SaaS Company.
 mindset: Build, Learn, Improve, Repeat
 ```
 
