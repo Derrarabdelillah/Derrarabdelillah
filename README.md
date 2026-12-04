@@ -90,18 +90,6 @@ mindset: Build, Learn, Improve, Repeat
 
 ---
 
-## 📌 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Derrarabdelillah/Ecom_Pro">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Derrarabdelillah&repo=Ecom_Pro&theme=github_dark&hide_border=true" alt="Featured project one" />
-</a>
-
-</div>
-
----
-
 ## 📈 Currently Focused On
 
 - Building production-minded full-stack applications.
