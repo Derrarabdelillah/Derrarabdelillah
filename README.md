@@ -15,7 +15,6 @@
   <a href="https://linkedin.com/in/abdelillahderrar"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://instagram.com/abdelillah.dev"><img src="https://img.shields.io/badge/Instagram-Follow-172B4D?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://www.abdelillahdev.work.gd"><img src="https://img.shields.io/badge/Portfolio-Explore-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:"><img src="https://img.shields.io/badge/Open%20to-Collaboration-172B4D?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Collaboration"/></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=Derrarabdelillah&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
