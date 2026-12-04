@@ -39,17 +39,41 @@ I'm a software developer focused on building useful digital products, from polis
 
 <div align="center">
 
-**Frontend**
+**Frontend Engineering**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js and Tailwind CSS"/>
 
-**Backend & Data**
+**Backend & Databases**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase&theme=dark" alt="Node.js, Express, MongoDB, PostgreSQL and Supabase"/>
 
-**Tools & Workflow**
+**DevOps & Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,vercel&theme=dark" alt="Git, GitHub, Linux, VS Code, Postman and Vercel"/>
+<img src="https://skillicons.dev/icons?i=docker,nginx,cloudflare,linux&theme=dark" alt="Docker, Nginx, Cloudflare and Linux"/>
+
+**CI/CD & Automation**
+
+<img src="https://skillicons.dev/icons?i=githubactions,git,github&theme=dark" alt="GitHub Actions, Git and GitHub"/>
+
+**Testing & Monitoring**
+
+<img src="https://skillicons.dev/icons?i=jest,selenium,sentry,postman&theme=dark" alt="Jest, Selenium, Sentry and Postman"/>
+
+**AI Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Claude- AI%20Assistant-172B4D?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude AI Assistant"/>
+</p>
+
+**Cloud Media & Asset Delivery**
+
+<p>
+  <img src="https://img.shields.io/badge/Cloudinary-Media%20Management-172B4D?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
+</p>
+
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=vscode,vercel,figma&theme=dark" alt="VS Code, Vercel and Figma"/>
 
 </div>
 
@@ -65,7 +89,12 @@ I'm a software developer focused on building useful digital products, from polis
 ## `04` / Contribution Activity
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Derrarabdelillah/Derrarabdelillah/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Derrarabdelillah/Derrarabdelillah/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Derrarabdelillah/Derrarabdelillah/output/github-contribution-grid-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/Derrarabdelillah/Derrarabdelillah/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution graph"/>
+  </picture>
+  <sub>Automatically regenerated daily with GitHub Actions.</sub>
 </div>
 
 ## `05` / What I'm Working On
