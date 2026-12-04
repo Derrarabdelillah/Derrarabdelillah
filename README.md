@@ -1,121 +1,92 @@
-
-<!-- ======================================================= -->
-<!--                 ABDELILLAH DERRAR                       -->
-<!--             GitHub Profile README                       -->
-<!-- ======================================================= -->
+<!--
+  Abdelillah Derrar | GitHub Profile
+  Brand: Midnight Navy + Electric Blue
+-->
 
 <div align="center">
 
-# 👋 Hey, I'm Abdelillah Derrar, Passionate about building softwares that scales & learning.
+<img src="assets/profile-banner.svg" width="100%" alt="Abdelillah Derrar — Software Developer" />
 
-### Full-Stack Developer | Building Real-World Software
+<a href="https://github.com/Derrarabdelillah">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=60A5FA&center=true&vCenter=true&width=720&lines=Building+Web+Apps+%26+SaaS+Products;Turning+ideas+into+useful+software;Exploring+AI+integrations+%26+agentic+apps;Learning+in+public.+Shipping+with+purpose." alt="Animated introduction" />
+</a>
 
-Building web applications, exploring AI-powered solutions,
-and turning ideas into products.
+<p>
+  <a href="https://linkedin.com/in/abdelillahderrar"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/abdelillah.dev"><img src="https://img.shields.io/badge/Instagram-Follow-172B4D?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.abdelillahdev.work.gd"><img src="https://img.shields.io/badge/Portfolio-Explore-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:"><img src="https://img.shields.io/badge/Open%20to-Collaboration-172B4D?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Collaboration"/></a>
+</p>
 
-[![GitHub followers](https://img.shields.io/github/followers/Derrarabdelillah?style=for-the-badge&logo=github&label=Followers&color=181717)](https://github.com/Derrarabdelillah)
-[![GitHub stars](https://img.shields.io/github/stars/Derrarabdelillah?style=for-the-badge&logo=github&label=Stars&color=181717)](https://github.com/Derrarabdelillah?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=Derrarabdelillah&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS)](https://github.com/Derrarabdelillah)
-
-[LinkedIn](https://linkedin.com/in/abdelillahderrar) • [Instagram](https://instagram.com/abdelillah.dev) • [Portfolio](https://www.abdelillahdev.work.gd)
+<img src="https://komarev.com/ghpvc/?username=Derrarabdelillah&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+## `01` / About
 
-```yaml
-name: Abdelillah Derrar
-role: Full-Stack Developer
-focus:
-  - Web Application Development
-  - Frontend Engineering
-  - Backend Engineering
-  - AI-Powered Applications
-currently_learning:
-  - LLM's, AI-Driven Development, AI-Integrations, Agentic AI Web Apps
-  - System Design, Design Patterns
-  - Reading Books: The Pragmatic Programmer, Data intensive applications
-  - Building SaaS Company.
-mindset: Build, Learn, Improve, Repeat
-```
+I'm a software developer focused on building useful digital products, from polished web interfaces to full-stack applications and SaaS platforms.
 
-- 💻 Building full-stack web applications and SaaS products.
-- 🌐 Working with modern frontend and backend technologies.
-- 🗄️ Learning to design reliable APIs and databases.
-- 🤖 Exploring AI integrations, LLMs, and AI agents.
-- 📈 Sharing my journey as I improve my engineering skills.
-- 🤝 Interested in collaborations, startups, and open source.
+- Building web applications and SaaS products from idea to delivery.
+- Working across frontend, backend, APIs and relational databases.
+- Exploring practical AI integrations, LLM-powered features and agentic workflows.
+- Strengthening software engineering, system design and architecture fundamentals.
+- Interested in meaningful collaborations, startups and real-world problems.
 
----
+> **My approach:** Understand the problem. Design the solution. Build it well. Keep improving.
 
-## 🛠️ Tech Stack
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend technologies" />
-</p>
-
-### Backend & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres" alt="Backend and database technologies" />
-</p>
-
-### Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,vercel,anthropic" alt="Development tools and platforms" />
-</p>
-
-
-
----
-
-## 📊 GitHub Dashboard
+## `02` / Tech Stack
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Derrarabdelillah&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" alt="GitHub statistics" />
+**Frontend**
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Derrarabdelillah&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Most used programming languages" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js and Tailwind CSS"/>
 
-<br/>
+**Backend & Data**
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Derrarabdelillah&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase&theme=dark" alt="Node.js, Express, MongoDB, PostgreSQL and Supabase"/>
+
+**Tools & Workflow**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,vercel&theme=dark" alt="Git, GitHub, Linux, VS Code, Postman and Vercel"/>
 
 </div>
 
----
-
-## 📈 Currently Focused On
-
-- Building production-minded full-stack applications.
-- Strengthening software engineering fundamentals.
-- Improving backend architecture and database design.
-- Exploring AI-powered features for real-world products.
-- Writing cleaner, more maintainable code.
-
----
-
-## 🤝 Let's Connect
+## `03` / GitHub Analytics
 
 <div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Derrarabdelillah)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdelillahderrar)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/abdelillah.dev)
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Derrarabdelillah&show_icons=true&hide_border=true&rank_icon=github&bg_color=0B1220&title_color=60A5FA&text_color=C7D2E0&icon_color=3B82F6" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Derrarabdelillah&layout=compact&hide_border=true&langs_count=7&bg_color=0B1220&title_color=60A5FA&text_color=C7D2E0" alt="Most used languages"/>
+  <br/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=Derrarabdelillah&hide_border=true&background=0B1220&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C7D2E0&dates=8294AE&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak"/>
 </div>
 
----
+## `04` / Contribution Activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Derrarabdelillah/Derrarabdelillah/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph"/>
+</div>
+
+## `05` / What I'm Working On
+
+- Building production-minded full-stack applications and SaaS products.
+- Improving backend architecture, database design and application security.
+- Exploring AI-powered product features and practical developer workflows.
+- Learning continuously and sharing useful parts of the journey.
+
+## `06` / Let's Build Something
 
 <div align="center">
 
-### 💡 Build things that solve real problems.
+**Have a product idea, a technical challenge, or an interesting collaboration?**
 
-*Learning in public. Building with purpose. Improving every day.*
+<a href="https://linkedin.com/in/abdelillahderrar"><img src="https://img.shields.io/badge/Let's_talk_on-LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's talk on LinkedIn"/></a>
+<a href="https://www.abdelillahdev.work.gd"><img src="https://img.shields.io/badge/Visit-my_portfolio-172B4D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio"/></a>
+
+<br/><br/>
+
+<sub>Designed with a midnight navy & electric blue identity · Built with curiosity and purpose.</sub>
 
 </div>
