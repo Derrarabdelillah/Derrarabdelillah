@@ -83,7 +83,7 @@ I'm a software developer focused on building useful digital products, from polis
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Derrarabdelillah&show_icons=true&hide_border=true&rank_icon=github&bg_color=0B1220&title_color=60A5FA&text_color=C7D2E0&icon_color=3B82F6" alt="GitHub statistics"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Derrarabdelillah&layout=compact&hide_border=true&langs_count=7&bg_color=0B1220&title_color=60A5FA&text_color=C7D2E0" alt="Most used languages"/>
   <br/>
-  <img width="70%" src="https://streak-stats.demolab.com?user=Derrarabdelillah&hide_border=true&background=0B1220&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C7D2E0&dates=8294AE&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=Derrarabdelillah&hide_border=true&background=0B1220&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C7D2E0&dates=8294AE&currStreakNum=F8FAFC&sideNums=F8FAFC&v=2" alt="GitHub contribution streak"/>
 </div>
 
 ## `04` / Contribution Activity
