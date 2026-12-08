@@ -45,7 +45,7 @@ I'm a software developer focused on building useful digital products, from polis
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase&theme=dark" alt="Node.js, Express, MongoDB, PostgreSQL and Supabase"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase,redis&theme=dark" alt="Node.js, Express, MongoDB, PostgreSQL and Supabase"/>
 
 **DevOps & Infrastructure**
 
