@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Abdelillah Derrar — Software Developer" />
+<img src="assets/profile-banner.svg" width="100%" alt="Abdelillah Derrar | Software Developer" />
 
 <a href="https://github.com/Derrarabdelillah">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=60A5FA&center=true&vCenter=true&width=720&lines=Building+Web+Apps+%26+SaaS+Products;Turning+ideas+into+useful+software;Exploring+AI+integrations+%26+agentic+apps;Learning+in+public.+Shipping+with+purpose." alt="Animated introduction" />
@@ -77,16 +77,7 @@ I'm a software developer focused on building useful digital products, from polis
 
 </div>
 
-## `03` / GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Derrarabdelillah&show_icons=true&hide_border=true&rank_icon=github&bg_color=0B1220&title_color=60A5FA&text_color=C7D2E0&icon_color=3B82F6" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Derrarabdelillah&layout=compact&hide_border=true&langs_count=7&bg_color=0B1220&title_color=60A5FA&text_color=C7D2E0" alt="Most used languages"/>
-  <br/>
-  <img width="70%" src="https://streak-stats.demolab.com?user=Derrarabdelillah&hide_border=true&background=0B1220&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=C7D2E0&dates=8294AE&currStreakNum=F8FAFC&sideNums=F8FAFC&v=2" alt="GitHub contribution streak"/>
-</div>
-
-## `04` / Contribution Activity
+## `03` / Contribution Activity
 
 <div align="center">
   <picture>
@@ -97,14 +88,14 @@ I'm a software developer focused on building useful digital products, from polis
   <sub>Automatically regenerated daily with GitHub Actions.</sub>
 </div>
 
-## `05` / What I'm Working On
+## `04` / What I'm Working On
 
 - Building production-minded full-stack applications and SaaS products.
 - Improving backend architecture, database design and application security.
 - Exploring AI-powered product features and practical developer workflows.
 - Learning continuously and sharing useful parts of the journey.
 
-## `06` / Let's Build Something
+## `05` / Let's Build Something
 
 <div align="center">
 
