@@ -82,7 +82,7 @@ I'm a software developer focused on building useful digital products, from polis
 <div align="center">
 
 <a href="https://github.com/Derrarabdelillah">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Derrarabdelillah&theme=transparent&hide_border=true&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=93C5FD&dates=94A3B8&stroke=1E3A5F&background=0D1117" width="100%" alt="GitHub contribution statistics: total contributions, current streak and longest streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Derrarabdelillah&theme=transparent&hide_border=true&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=93C5FD&dates=94A3B8&stroke=1E3A5F&background=0D1117" width="75%" alt="GitHub contribution statistics: total contributions, current streak and longest streak"/>
 </a>
 
   <picture>
