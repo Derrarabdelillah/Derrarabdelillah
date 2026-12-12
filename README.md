@@ -8,7 +8,7 @@
 <img src="assets/profile-banner.svg" width="100%" alt="Abdelillah Derrar | Software Developer" />
 
 <a href="https://github.com/Derrarabdelillah">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=60A5FA&center=true&vCenter=true&width=720&lines=Building+Web+Apps+%26+SaaS+Products;Turning+ideas+into+useful+software;Exploring+AI+integrations+%26+agentic+apps;Learning+in+public.+Shipping+with+purpose." alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=850&color=60A5FA&center=true&vCenter=true&width=720&lines=Helping+Founders+Build+SaaS+Products;Turning+Validated+Ideas+into+Working+Software;Software+Development+%26+AI+Integration;Building+Useful+Digital+Products." alt="Animated introduction" />
 </a>
 
 <p>
@@ -25,15 +25,15 @@
 
 ## `01` / About
 
-I'm a software developer focused on building useful digital products, from polished web interfaces to full-stack applications and SaaS platforms.
+ I'm a software developer focused on helping founders turn **validated ideas into functional SaaS products** through software development and AI integration.
 
-- Building web applications and SaaS products from idea to delivery.
-- Working across frontend, backend, APIs and relational databases.
-- Exploring practical AI integrations, LLM-powered features and agentic workflows.
-- Strengthening software engineering, system design and architecture fundamentals.
-- Interested in meaningful collaborations, startups and real-world problems.
+- Helping founders move from a validated product idea to a working SaaS application.
+- Building across frontend, backend, APIs and databases.
+- Integrating AI where it creates practical value for the product.
+- Focusing on clear requirements, maintainable implementation and real user problems.
+- Open to working with founders who have a defined product direction and a realistic plan.
 
-> **My approach:** Understand the problem. Design the solution. Build it well. Keep improving.
+> **My approach:** Understand the product. Clarify what matters. Build the solution. Improve through feedback.
 
 ## `02` / Tech Stack
 
@@ -95,16 +95,16 @@ I'm a software developer focused on building useful digital products, from polis
 
 ## `04` / What I'm Working On
 
-- Building production-minded full-stack applications and SaaS products.
+- Building and improving full-stack applications and SaaS products.
+- Exploring practical AI integrations that support real product use cases.
 - Improving backend architecture, database design and application security.
-- Exploring AI-powered product features and practical developer workflows.
-- Learning continuously and sharing useful parts of the journey.
+- Sharing lessons from building and developing digital products.
 
 ## `05` / Let's Build Something
 
 <div align="center">
 
-**Have a product idea, a technical challenge, or an interesting collaboration?**
+**Have a validated SaaS idea and need help turning it into a functional product?**
 
 <a href="https://linkedin.com/in/abdelillahderrar"><img src="https://img.shields.io/badge/Let's_talk_on-LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="Let's talk on LinkedIn"/></a>
 <a href="https://www.abdelillahdev.work.gd"><img src="https://img.shields.io/badge/Visit-my_portfolio-172B4D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio"/></a>
